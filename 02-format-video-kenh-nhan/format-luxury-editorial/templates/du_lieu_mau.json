@@ -1,0 +1,76 @@
+{
+  "_huong_dan": "Chép thành work/du_lieu.json rồi thay nội dung. Mọi mốc tính bằng giây, lấy từ voice/words.json. Đường dẫn tính từ gốc dự án. Dữ kiện trong bản mẫu chỉ minh họa cách điền: bài của bạn phải có nguồn riêng.",
+  "duoi_giay": 1.0,
+  "bgm": "assets/nhac.mp3",
+  "bgm_tu_giay": 0,
+  "nhac_thap_hon_giong_db": 20,
+  "thu_muc_font": "src/fonts",
+  "font_cta": "",
+  "ngat_dong": [],
+  "nen": [
+    {"tu": 0, "file": "src/footage/mo_dau.mp4", "vao": 0.2, "ra": 9.8, "tam_x": [0.49, 0.51], "zoom": [1.05, 1.15], "sang": 0.69, "hoa": 0},
+    {"tu": 9.1, "file": "src/footage/alsace.mp4", "vao": 1.4, "ra": 9.8, "tam_x": [0.70, 0.55], "zoom": [1.02, 1.10], "sang": 0.64, "hoa": 0.39, "noi_suy": true},
+    {"tu": 16.76, "file": "src/footage/bavaria.mp4", "vao": 0, "ra": 8.4, "tam_x": [0.47, 0.55], "zoom": [1.02, 1.09], "sang": 0.70, "hoa": 0.39, "noi_suy": true},
+    {"tu": 24.66, "file": "src/footage/le_puy.mp4", "vao": 10.5, "ra": 20.0, "tam_x": [0.30, 0.51], "zoom": [1.10, 1.20], "sang": 0.72, "hoa": 0.39, "noi_suy": true},
+    {"tu": 34.1, "file": "src/footage/van_da.mp4", "vao": 0.3, "ra": 9.0, "zoom": [1.15, 1.05], "sang": 0.62, "hoa": 0.39},
+    {"tu": 42.6, "file": "src/footage/thanh_pham.mp4", "vao": 0, "ra": 15.0, "zoom": [1.10, 1.02], "sang": 0.75, "hoa": 0.28}
+  ],
+  "mo_dau": {
+    "den": 9.1,
+    "nhan": "ĐẰNG SAU TÚI HIỆU",
+    "dong": [["Ai làm ra", "thuong"], ["tấm da?", "nghieng"]],
+    "ban_do": {"anh": "src/ban_do.png", "luc": 1.2},
+    "diem": [
+      {"nhan": "Haas", "x": 652, "y": 898, "luc": 4.4},
+      {"nhan": "Perlinger", "x": 836, "y": 852, "luc": 5.3},
+      {"nhan": "du Puy", "x": 511, "y": 1064, "luc": 6.1}
+    ],
+    "chot": {"chu": "Ba xưởng thuộc da", "luc": 7.7}
+  },
+  "chuong": [
+    {
+      "tu": 9.1, "den": 16.76, "nhan": "TANNERIES", "ten": "Haas", "dia_danh": "Alsace, Pháp",
+      "web": {"anh": "src/web/haas.png", "cat": null, "ten_mien": "<tên miền thật>", "luc": 10.5},
+      "huy_hieu": {"tren": "TỪ NĂM", "so": "1842", "duoi": "", "luc": 12.3},
+      "van_da": {"anh": "src/van_da_1.jpg", "nhan": "Da bê", "luc": 13.2},
+      "the": {"dau": "Chanel", "phu": "Từ năm 2013", "luc": 14.2}
+    },
+    {
+      "tu": 16.76, "den": 24.66, "nhan": "XƯỞNG THUỘC DA", "ten": "Perlinger", "dia_danh": "Bavaria, Đức",
+      "web": {"anh": "src/web/perlinger.png", "cat": null, "ten_mien": "<tên miền thật>", "luc": 18.2},
+      "huy_hieu": {"tren": "TỪ NĂM", "so": "1864", "duoi": "", "luc": 20.0},
+      "van_da": {"anh": "src/footage/van_da.mp4", "giay": 2.0, "nhan": "", "luc": 21.5},
+      "the": {"dau": "Chicago", "phu": "Huy chương vàng · 1893", "luc": 22.7}
+    },
+    {
+      "tu": 24.66, "den": 34.1, "nhan": "TANNERIES", "ten": "du Puy", "dia_danh": "Haute-Loire, Pháp",
+      "web": {"anh": "src/web/du_puy.png", "cat": null, "ten_mien": "<tên miền thật>", "luc": 26.4},
+      "huy_hieu": {"tren": "TỪ NĂM", "so": "1946", "duoi": "", "luc": 28.0},
+      "van_da": {"anh": "src/van_da_3.jpg", "nhan": "Box Calf", "luc": 29.6},
+      "the": {"dau": "Hermès", "phu": "Từ năm 2015", "luc": 31.5}
+    }
+  ],
+  "tom_tat": {
+    "tu": 34.5, "den": 41.0, "nhan": "BẠN ĐỂ Ý KHÔNG?",
+    "the": [
+      {"anh": "src/van_da_1.jpg", "dau": "Chanel", "phu": "Tanneries Haas", "so": "2013", "luc": 35.4},
+      {"anh": "src/van_da_3.jpg", "dau": "Hermès", "phu": "Tanneries du Puy", "so": "2015", "luc": 36.2}
+    ]
+  },
+  "ket": {
+    "tu": 42.6, "den": 49.0, "nhan": "NHẠN LÀM ĐỒ DA NÊN HIỂU",
+    "dong": [
+      {"chu": "Logo in lúc nào", "kieu": "thuong", "luc": 43.2},
+      {"chu": "cũng được.", "kieu": "nghieng", "luc": 44.0},
+      {"chu": "Còn tấm da tốt", "kieu": "thuong", "luc": 45.2},
+      {"chu": "thì không in ra được.", "kieu": "nghieng", "luc": 46.0}
+    ]
+  },
+  "cta": {
+    "tu": 49.2, "nhan": "CÒN BẠN?",
+    "dong": [
+      {"chu": "CHỌN MUA VÌ TẤM DA,", "luc": 49.4},
+      {"chu": "HAY VÌ CÁI LOGO?", "luc": 50.0}
+    ]
+  }
+}

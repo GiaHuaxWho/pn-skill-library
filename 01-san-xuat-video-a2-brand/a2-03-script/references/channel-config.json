@@ -1,0 +1,30 @@
+{
+  "_doc": "Giọng kênh dùng khi viết và chấm lời. Đường dẫn, giọng đọc, âm lượng nằm ở workspace.json (mẫu: config/workspace.example.json ở gốc repo).",
+  "kenh": {
+    "thuong_hieu": "Vân Phong Các",
+    "nguoi_dan": "Chị Nhạn",
+    "nguoi_xem": "30–40 tuổi, thích túi và đồ da"
+  },
+  "loi": {
+    "xung": "Nhạn",
+    "goi": ["bạn", "mọi người"],
+    "cam_xung": ["em", "anh chị", "quý khách", "quý vị"],
+    "tu_cam": [
+      "không chỉ… mà còn",
+      "biểu tượng của sự tinh tế",
+      "đẳng cấp",
+      "hành trình hơn nửa thế kỷ",
+      "đồng hành mỗi ngày",
+      "bí mật lắm"
+    ],
+    "chu_moi_giay": 4.1,
+    "so_chu": [170, 380]
+  },
+  "cam": [
+    "giá, khuyến mãi, mua ngay",
+    "so túi của xưởng với túi hãng",
+    "chê hãng khi không có nguồn",
+    "cổ súy hàng nhái",
+    "gợi dáng túi Birkin hoặc Kelly"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "script_vN.json",
+  "description": "Khuôn file kịch bản. Kiểm bằng: pip install check-jsonschema, rồi check-jsonschema --schemafile output-schema.json script_v1.json",
+  "type": "object",
+  "required": ["job_id", "version", "status", "main_question", "voiceover", "scenes", "claims", "pronunciation", "paast_check", "open_issues"],
+  "properties": {
+    "job_id": {"type": "string"},
+    "version": {"type": "string", "pattern": "^v[0-9]+$"},
+    "status": {"enum": ["draft", "qc_pass", "approved"], "description": "approved chỉ ghi sau khi người duyệt đồng ý"},
+    "main_question": {"type": "string"},
+    "big_insight": {"type": "string"},
+    "words": {"type": "integer"},
+    "duration": {"type": "number", "description": "Trước khi có giọng là ước tính, sau đó là số đo"},
+    "voiceover": {"type": "string", "description": "Lời sạch, đúng từng chữ sẽ đọc. Không ghi chú, không phiên âm"},
+    "scenes": {
+      "type": "array", "minItems": 5,
+      "items": {
+        "type": "object", "required": ["id", "voiceover", "visual_brief"],
+        "properties": {
+          "id": {"type": "integer"},
+          "part": {"enum": ["HOOK", "MO", "THAN", "GIA_TRI", "CTA"]},
+          "start": {"type": "number"}, "end": {"type": "number"},
+          "voiceover": {"type": "string", "description": "Rỗng nếu cảnh không lời"},
+          "visual_brief": {"type": "string"},
+          "on_screen_text": {"type": ["string", "null"]},
+          "host_speaks": {"type": "boolean", "description": "true = chị Nhạn nhép miệng câu này"},
+          "illustration_note": {"type": ["string", "null"]},
+          "asset_status": {"enum": ["available", "planned", "missing"]},
+          "fallback": {"type": ["string", "null"]},
+          "claim_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "claims": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["claim_id", "text", "type", "status", "source_refs"],
+        "properties": {
+          "claim_id": {"type": "string"}, "text": {"type": "string"},
+          "type": {"enum": ["fact", "brand_statement", "told_story", "opinion", "craft"]},
+          "status": {"enum": ["verified", "verified_as_told", "opinion", "craft_unverified", "disputed", "pending"]},
+          "source_refs": {"type": "array", "items": {"type": "string"}},
+          "scope": {"type": "string"}
+        },
+        "if": {"properties": {"status": {"enum": ["verified", "verified_as_told"]}}},
+        "then": {"properties": {"source_refs": {"minItems": 1}}}
+      }
+    },
+    "sources": {"description": "Bảng nguồn, hoặc đường dẫn tới research.md mục A"},
+    "pronunciation": {"type": "object", "additionalProperties": {"type": "string"}},
+    "paast_check": {"type": "object", "required": ["CRAVES", "S-FACES", "BRANDS", "STICKS", "TRUSTS"]},
+    "open_issues": {"type": "array"}
+  }
+}

@@ -1,0 +1,24 @@
+# Media & binary files belong on Google Drive, never in GitHub Skill Library
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.rar
+*.7z
+*.db
+*.sqlite
+*.pyc
+__pycache__/
+.venv/
+node_modules/
+.env
+.env.*
+*secret*
+*token*
+*cookie*
+.DS_Store
+Thumbs.db

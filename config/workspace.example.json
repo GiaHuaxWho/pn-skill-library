@@ -1,0 +1,62 @@
+{
+  "_huong_dan": "Sao chép file này thành workspace.json trong thư mục dự án của bạn rồi sửa cho đúng máy mình. Không ghi API key, token, cookie hay mật khẩu vào đây.",
+  "brand": "Vân Phong Các",
+  "host_name": "Chị Nhạn",
+  "pronouns": "Nhạn – bạn / mọi người",
+  "channels": [
+    {
+      "id": "nhan-1",
+      "name": "Nhạn 1 - Xưởng Da Thủ Công",
+      "content": "Đủ 4 tuyến A1–A4, gốc là chuyện người và chuyện nghề"
+    },
+    {
+      "id": "nhan-2",
+      "name": "Nhạn 2 - Soi Đồ Da",
+      "content": "Soi đồ da: A1 đố vui, react và A2 kiến thức"
+    },
+    {
+      "id": "nhan-3",
+      "name": "Nhạn 3 - Ghiền Đồ Da",
+      "content": "Theo kế hoạch Người duyệt chốt từng đợt"
+    },
+    {
+      "id": "xuong",
+      "name": "Xưởng Đồ Da VPC - Hàng Nhà",
+      "content": "Chỉ sản phẩm Hàng Nhà VPC, không dùng hàng xưởng ngoài"
+    }
+  ],
+  "approver": "Người duyệt (PO / Leader)",
+  "paths": {
+    "projects_dir": "./du-an",
+    "assets_dir": "./assets",
+    "broll_dir": "./assets/broll",
+    "output_dir": "./output"
+  },
+  "tts": {
+    "provider": "<DIEN_TEN_DICH_VU_TTS>",
+    "voice_id": "<DIEN_VOICE_ID_CUA_BAN>",
+    "speed": 1.1
+  },
+  "lipsync_source": {
+    "folder_name": "Chị Nhạn nói kịch bản",
+    "drive_url": "<DAN_LINK_THU_MUC_DRIVE_CUA_BAN>",
+    "local_dir": "./assets/lipsync",
+    "allowed_files": [
+      "Anh chị có đoán được.mp4",
+      "c Nhan noi.mp4",
+      "Cùng bình luận chia sẻ với bạn nhé.mp4",
+      "Nhạn rất thích loại da này vì.mp4"
+    ],
+    "rule": "Chỉ dùng đúng 4 video này để lipsync Chị Nhạn. Cấm clip kb_* và mọi clip khác. Cần quyền xem thư mục thì hỏi Người duyệt."
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "audio": {
+    "lufs": -12.5,
+    "true_peak": -1.5,
+    "bgm_gap_lu": "18-22"
+  }
+}
