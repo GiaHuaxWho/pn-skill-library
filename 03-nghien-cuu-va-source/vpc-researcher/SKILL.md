@@ -85,6 +85,20 @@ Chỉ dán mã mà bạn đọc hiểu vào Console. Tải lại trang để b�
 
 Trùng một lớp là bỏ ý đó. Ngoại lệ duy nhất là bài thắng nằm trong danh sách tái chế của `vpc-planner`.
 
+### Đầu ra chuẩn phân tích kênh (Bảng Google Sheets 4 tab × 22 cột)
+
+Khi phân tích sâu một kênh đối thủ (Top 10–20 video view/tim cao nhất), xuất chuẩn **4 tab** để Người duyệt và đội sản xuất soi ngang–dọc ngay:
+
+1. **`Phan tich video` (1 video = 1 hàng, đủ 22 cột chia 5 lớp):**
+   - *Lớp 1 · Dữ liệu gốc (1–6):* `Nền tảng` · `Tên kênh` · `Link kênh` · `Link video` · `Chỉ số (View / Like / Comment / Share-Lưu)` · `Transcript nguyên văn` (bản sạch dịch Việt).
+   - *Lớp 2 · Hook & Concept (7–11):* `Loại hook` · `Điểm hook H.E.A.R.T (/10)` (5 tiêu chí × 2 điểm: *Thu hút chú ý*, *Tò mò/cảm xúc*, *Liên quan*, *Rõ ràng/tự nhiên*, *Phù hợp nội dung sau* + phân tích `H/E/A/R` & `Motivator`) · `Concept chính (số + tên)` (bảng mã `#1 So sánh`, `#2 Hữu ích`, `#7 Hành trình`, `#8 Cảm động`, `#9 Gây tranh cãi`, `#12 Bật mí bí mật`, `#14 Nghịch lý`, `#16 Cảnh báo`, `#18 Dữ liệu/nghiên cứu`, `#32 Số` kèm bằng chứng) · `Concept phụ` · `Cấu trúc video (mở - thân - kết, kèm mốc thời gian)`.
+   - *Lớp 3 · Giải phẫu Visual (12–15):* `Visual hook (khung hình 0–3 giây đầu)` · `Kỹ thuật dựng visual nổi bật` · `Nhịp cắt cảnh & bố cục khung hình` · `Áp dụng visual cho Vân Phong Các`.
+   - *Lớp 4 · Cơ chế Viral & Khán giả (16–19):* `Key viral` · `Yếu tố giữ chân người xem` · `Comment top (tóm tắt + trích dẫn nổi bật có số tim)` · `Insight khán giả từ comment` (phân rõ kéo uy tín/follow hay kéo nhu cầu mua).
+   - *Lớp 5 · Chuyển hóa cho VPC (20–22):* `Công thức rút ra` (chuỗi mũi tên `Hook → Bằng chứng → Lật → Kết`) · `Ý tưởng áp dụng cho Vân Phong Các` · `Kịch bản viết lại đề xuất` (~1 phút, `230–270` âm tiết, giọng Chị Nhạn, chỉ chứa thân kịch bản để đọc luôn).
+2. **`Tong hop kenh` (8 cột):** 1 dòng đúc kết toàn kênh (*Tên kênh · Nền tảng · Link · Số video · Concept lặp nhiều nhất · Công thức chung · Hook đặc trưng · Phong cách visual đặc trưng*).
+3. **`Theo cot` (xoay ngang ma trận):** Hàng = 22 trường, Cột = Video 1..Video N để so ngang 1 phát thấy toàn bộ Hook / Công thức / Kịch bản.
+4. **`Huong dan`:** Quy trình thực hiện, quy ước kịch bản viết lại, ứng dụng tại VPC và trạng thái tiến độ.
+
 ### Chuẩn bằng chứng
 
 - Ghi đã xem gì, chưa xem gì, số lấy ngày nào.
